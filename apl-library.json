@@ -1,0 +1,20 @@
+{
+  "name": "langchain_typesafe",
+  "package": "langchain-typesafe",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_typesafe — مكتبة langchain_typesafe للغة APL للغة APL",
+  "description": "مكتبة langchain_typesafe للغة APL. كلمات عربية للغة APL تلف حزمة langchain_typesafe.",
+  "entry": "langchain_typesafe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-typesafe"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_typesafe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_typesafe"
+}
