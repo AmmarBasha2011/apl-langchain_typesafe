@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة langchain_typesafe للغة APL
 
 مكتبة langchain_typesafe للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_typesafe`.
